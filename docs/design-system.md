@@ -99,7 +99,7 @@ Storybook は `.storybook/preview.ts` から `destyle.css` と `src/styles/globa
 
 ## コンポーネントを選ぶ
 
-`ui/` の Docs に各コンポーネントの用途・制約・プロパティ・実例をまとめています。`Tag` は既存の Storybook 資料も引き続き参照できます。
+`ui/` の Docs に各コンポーネントの用途・制約・プロパティ・実例をまとめています。
 
 `Header`・`Footer`・`AnimationIcon` はサイト固有です。独自のナビゲーション・SNS リンク・アニメーション状態を持つため、汎用部品として使う際はその前提を確認します。Footer の画像は `public/` から Storybook に配信します。
 

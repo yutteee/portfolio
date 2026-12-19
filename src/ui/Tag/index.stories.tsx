@@ -1,3 +1,4 @@
+import usageGuide from "../../../docs/components/Tag.md?raw";
 import type { Meta, StoryObj } from "@storybook/react";
 import { Tag } from ".";
 
@@ -14,8 +15,7 @@ const meta: Meta<typeof Tag> = {
   parameters: {
     docs: {
       description: {
-        component:
-          "タグ／バッジを統一する汎用コンポーネントです。強弱は variant（primary / secondary）で表現します。",
+        component: usageGuide,
       },
     },
   },

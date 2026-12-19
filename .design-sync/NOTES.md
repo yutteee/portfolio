@@ -3,9 +3,20 @@
 This repo is a portfolio app (Astro + React), not a packaged component library, so
 the sync uses a few adaptations beyond the converter defaults.
 
+> **2026-12-19 — 公開先が変わった。** 単独の claude.ai/design は 2026-12-14 に終了し、
+> `config.json` の `projectId` が指す旧プロジェクトには同期できない。現在の公開先は Claude の
+> アーティファクト <https://claude.ai/artifact/5aGu53KuNir3jPTUV9kQxz>（本人のみ閲覧可）。
+> `/design-sync` は Claude Code 2.1.329 以降をローカルで使い、リンクを聞かれたら上の URL を渡す。
+> 2026-12-19 の更新は `/design-sync` ではなく、このリポジトリの `main` から新形式
+> （`tokens.json` / `components/bundle.js` / `components/<Name>/preview.html`）で直接生成した。
+>
+> 以下の手順のうち `localize.mjs`・Footer 画像の手動コピー・`@kind` コメントは旧形式の出力が
+> 前提。新形式では不要だったが、新しい `/design-sync` の出力では未確認。初回の実行時に確認し、
+> 不要なら削除する。
+
 ## How this repo is wired for design-sync
 
-- **Runtime entry**: `.design-sync/entry.tsx` — a barrel re-exporting the 10 storied
+- **Runtime entry**: `.design-sync/entry.tsx` — a barrel re-exporting the 11 storied
   React components. Passed via `--entry`; esbuild bundles it into `window.PurpleProxima`.
 - **Types entry**: `.design-sync/ds-types.d.ts` — a declaration barrel re-exporting the
   components + their `*Props`. `package.json` `"types"` points at it. **Required**: the

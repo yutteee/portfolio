@@ -36,6 +36,7 @@
     "PageTitle": "src/ui/PageTitle/index.tsx",
     "ProductItem": "src/ui/ProductItem/index.tsx",
     "Scrap": "src/ui/Scrap/index.tsx",
+    "Tag": "src/ui/Tag/index.tsx",
     "Footer": "src/features/Footer/index.tsx",
     "AnimationIcon": "src/features/AnimationIcon/index.tsx",
     "Header": "src/features/Header/index.tsx"
